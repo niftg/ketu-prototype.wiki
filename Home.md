@@ -9,3 +9,10 @@ todo list:
   - param setter
   - array slicer
   - output renderer
+* autosaving draft functions
+  - into localStorage?
+
+issues:
+* crashes during loading some types of json data
+  - ex. `youjogo.json`,`toadua_dump.json`
+  - possibly because of too many lines?
