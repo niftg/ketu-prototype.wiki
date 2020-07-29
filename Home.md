@@ -14,5 +14,6 @@ todo list:
 
 issues:
 * crashes during loading some types of json data
+  - (iPhone 8 Safari)
   - ex. `youjogo.json`,`toadua_dump.json`
   - possibly because of too many lines?
