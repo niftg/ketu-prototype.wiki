@@ -1,1 +1,11 @@
 Welcome to the ketu-prototype wiki!
+
+todo list:
+* a tool for function source merging operation
+  - ex. [`a=>a.split()`,`b=>b.join()`] → `a=>a.split().join()`
+  - (and function composition?)
+    - maybe another pipeline is needed
+* special function source inputs
+  - param setter
+  - array slicer
+  - output renderer
