@@ -9,15 +9,17 @@ todo list:
   - param setter
   - array slicer
   - output renderer
-* autosaving draft functions
-  - into localStorage?
+* [x] autosaving draft functions
+  - [x] into localStorage/sessionStorage
 * “subpipes” (registered/used as global variables)
   - `const sp = app.subpipes`?
+* single config menu of whole app?
+* (handle async function pipes?)
 
 issues:
-* crashes during loading some types of json/text data
+* possibly crashes during loading some types of json/text data
   - (iPhone 8 Safari)
-  - ex. `youjogo.json`,`toadua_dump.json`
+  - [x] ex. `youjogo.json`,`toadua_dump.json`
   - possibly because of too many lines?
     - (crashes when the data are thrown into the initInput textarea)
-    - threshold: approx. 10000 lines?
+    - [x] threshold: approx. 10000 lines?
