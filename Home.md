@@ -14,6 +14,7 @@ todo list:
 * “subpipes” (registered/used as global variables)
   - `const sp = app.subpipes`?
 * single config menu of whole app?
+* pause pipeline
 * (handle async function pipes?)
 
 issues:
