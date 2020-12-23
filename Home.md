@@ -27,3 +27,4 @@ issues:
   - possibly because of too many lines?
     - (crashes when the data are thrown into the initInput textarea)
     - [x] threshold: approx. 10000 lines?
+* undesirable behaviour with in-place functions such as `sort()`
