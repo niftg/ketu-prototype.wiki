@@ -19,6 +19,7 @@ todo list:
     - maybe another pipeline is needed
 * [x] autosaving draft functions
   - [x] into localStorage/sessionStorage
+* notify when fetch() fails
 
 issues:
 * possibly crashes during loading some types of json/text data
